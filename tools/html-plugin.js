@@ -69,6 +69,7 @@ export function htmlContent() {
             .join("");
 
           const cardParts = {
+            innerClass: card.innerClass ? card.innerClass : "",
             images: imagesHTML,
             caption: captionHTML,
             text: textHTML,
