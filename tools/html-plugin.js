@@ -1,7 +1,11 @@
 import path from "path";
 import fs from "fs";
+import { normalizePath } from "vite";
 
 const root = path.resolve(__dirname, "..");
+const watchedDirs = ["src/content", "src/templates", "src/html"].map(
+  (dir) => `${normalizePath(path.resolve(root, dir))}/`,
+);
 
 function fillTemplate(template, data, source) {
   return template.replace(/\{\{(\w+)\}\}/g, (placeholder, key) => {
@@ -39,7 +43,10 @@ export function htmlContent() {
 
         const mediaPath = path.resolve(root, "src/content/media.json");
         const media = JSON.parse(fs.readFileSync(mediaPath, "utf8"));
-        const photoTemplatePath = path.resolve(root, "src/templates/photo.html");
+        const photoTemplatePath = path.resolve(
+          root,
+          "src/templates/photo.html",
+        );
         const photoTemplate = fs.readFileSync(photoTemplatePath, "utf8");
         const cardTemplatePath = path.resolve(root, "src/templates/card.html");
         const cardTemplate = fs.readFileSync(cardTemplatePath, "utf8");
@@ -70,6 +77,11 @@ export function htmlContent() {
           return fillTemplate(cardTemplate, cardParts, `card ${id.trim()}`);
         });
       },
+    },
+    handleHotUpdate(context) {
+      const isWatched = watchedDirs.some((dir) => context.file.startsWith(dir));
+      if (!isWatched) return;
+      context.server.ws.send({ type: "full-reload" });
     },
   };
 }
