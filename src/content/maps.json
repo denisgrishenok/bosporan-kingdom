@@ -1,11 +1,114 @@
 {
     "Bospor_525-500_bc": {
         "avif": "/maps/Bospor_525-500_bc.avif",
-        "src": "/maps/Bospor_525-500_bc.png", 
-        "alt": "Карта греческих городов и поселений Боспора 525-500 гг. до н.э.", 
+        "src": "/maps/Bospor_525-500_bc.png",
+        "alt": "Карта греческих городов и поселений Боспора 525-500 гг. до н.э.",
         "width": "2000",
         "height": "1740",
         "full": "/maps/Bospor_525-500_bc-full.avif"
+    },
+    "Bospor_450-425_bc": {
+        "avif": "/maps/Bospor_450-425_bc.avif",
+        "src": "/maps/Bospor_450-425_bc.png",
+        "alt": "Карта греческих городов и поселений Боспора 450-425 гг. до н.э.",
+        "width": "2000",
+        "height": "1791",
+        "full": "/maps/Bospor_450-425_bc-full.avif"
+    },
+    "Bospor_125-100_bc": {
+        "avif": "/maps/Bospor_125-100_bc.avif",
+        "src": "/maps/Bospor_125-100_bc.png",
+        "alt": "Карта греческих городов и поселений Боспора 125-100 гг. до н.э.",
+        "width": "2000",
+        "height": "1821",
+        "full": "/maps/Bospor_125-100_bc-full.avif"
+    },
+    "Bospor_225-200_bc": {
+        "avif": "/maps/Bospor_225-200_bc.avif",
+        "src": "/maps/Bospor_225-200_bc.png",
+        "alt": "Карта греческих городов и поселений Боспора 225-200 гг. до н.э.",
+        "width": "2000",
+        "height": "1821",
+        "full": "/maps/Bospor_225-200_bc-full.avif"
+    },
+    "Bospor_325-300_bc": {
+        "avif": "/maps/Bospor_325-300_bc.avif",
+        "src": "/maps/Bospor_325-300_bc.png",
+        "alt": "Карта греческих городов и поселений Боспора 325-300 гг. до н.э.",
+        "width": "2000",
+        "height": "1821",
+        "full": "/maps/Bospor_325-300_bc-full.avif"
+    },
+    "Bospor_350-325_bc": {
+        "avif": "/maps/Bospor_350-325_bc.avif",
+        "src": "/maps/Bospor_350-325_bc.png",
+        "alt": "Карта греческих городов и поселений Боспора 350-325 гг. до н.э.",
+        "width": "2000",
+        "height": "1821",
+        "full": "/maps/Bospor_350-325_bc-full.avif"
+    },
+    "Bospor_375-350_bc": {
+        "avif": "/maps/Bospor_375-350_bc.avif",
+        "src": "/maps/Bospor_375-350_bc.png",
+        "alt": "Карта греческих городов и поселений Боспора 375-350 гг. до н.э.",
+        "width": "2000",
+        "height": "1787",
+        "full": "/maps/Bospor_375-350_bc-full.avif"
+    },
+    "Bospor_375-400": {
+        "avif": "/maps/Bospor_375-400.avif",
+        "src": "/maps/Bospor_375-400.png",
+        "alt": "Карта городов и поселений Боспора 375-400 гг. н.э.",
+        "width": "2000",
+        "height": "1821",
+        "full": "/maps/Bospor_375-400-full.avif"
+    },
+    "Bospor_250-275": {
+        "avif": "/maps/Bospor_250-275.avif",
+        "src": "/maps/Bospor_250-275.png",
+        "alt": "Карта городов и поселений Боспора 250-275 гг. н.э.",
+        "width": "2000",
+        "height": "1821",
+        "full": "/maps/Bospor_250-275-full.avif"
+    },
+    "Bospor_200-225": {
+        "avif": "/maps/Bospor_200-225.avif",
+        "src": "/maps/Bospor_200-225.png",
+        "alt": "Карта городов и поселений Боспора 200-225 гг. н.э.",
+        "width": "2000",
+        "height": "1821",
+        "full": "/maps/Bospor_200-225-full.avif"
+    },
+    "Bospor_01-25": {
+        "avif": "/maps/Bospor_01-25.avif",
+        "src": "/maps/Bospor_01-25.png",
+        "alt": "Карта городов и поселений Боспора 01-25 гг. н.э.",
+        "width": "2000",
+        "height": "1821",
+        "full": "/maps/Bospor_01-25-full.avif"
+    },
+    "Bospor_25-01_bc": {
+        "avif": "/maps/Bospor_25-01_bc.avif",
+        "src": "/maps/Bospor_25-01_bc.png",
+        "alt": "Карта греческих городов и поселений Боспора 25-01 гг. до н.э.",
+        "width": "2000",
+        "height": "1821",
+        "full": "/maps/Bospor_25-01_bc-full.avif"
+    },
+    "Bospor_50-25_bc": {
+        "avif": "/maps/Bospor_50-25_bc.avif",
+        "src": "/maps/Bospor_50-25_bc.png",
+        "alt": "Карта греческих городов и поселений Боспора 50-25 гг. до н.э.",
+        "width": "2000",
+        "height": "1820",
+        "full": "/maps/Bospor_50-25_bc-full.avif"
+    },
+    "Bospor_100-50_bc": {
+        "avif": "/maps/Bospor_100-50_bc.avif",
+        "src": "/maps/Bospor_100-50_bc.png",
+        "alt": "Карта греческих городов и поселений Боспора 100-50 гг. до н.э.",
+        "width": "2000",
+        "height": "1832",
+        "full": "/maps/Bospor_100-50_bc-full.avif"
     }
-        
-} 
+}
