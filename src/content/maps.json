@@ -1,3 +1,11 @@
 {
-    
-}
+    "Bospor_525-500_bc": {
+        "avif": "/maps/Bospor_525-500_bc.avif",
+        "src": "/maps/Bospor_525-500_bc.png", 
+        "alt": "Карта греческих городов и поселений Боспора 525-500 гг. до н.э.", 
+        "width": "2000",
+        "height": "1740",
+        "full": "/maps/Bospor_525-500_bc-full.avif"
+    }
+        
+} 

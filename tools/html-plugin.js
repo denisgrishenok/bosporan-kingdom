@@ -50,8 +50,13 @@ export function htmlContent() {
         const photoTemplate = fs.readFileSync(photoTemplatePath, "utf8");
         const cardTemplatePath = path.resolve(root, "src/templates/card.html");
         const cardTemplate = fs.readFileSync(cardTemplatePath, "utf8");
+        const mapPath = path.resolve(root, "src/content/maps.json");
+        const map = JSON.parse(fs.readFileSync(mapPath, "utf8"));
+        const mapTemplatePath = path.resolve(root, "src/templates/map.html");
+        const mapTemplate = fs.readFileSync(mapTemplatePath, "utf8");
+      
 
-        return htmlReplace.replace(/<!-- card:(.+?) -->/g, (match, id) => {
+        const withCards = htmlReplace.replace(/<!-- card:(.+?) -->/g, (match, id) => {
           const card = media[id.trim()];
 
           if (!card) throw new Error(`Media not found: "${id}"`);
@@ -76,7 +81,17 @@ export function htmlContent() {
           };
 
           return fillTemplate(cardTemplate, cardParts, `card ${id.trim()}`);
+
         });
+
+        return withCards.replace(/<!-- map:(.+?) -->/g, (match, id) => {
+          const mapData = map[id.trim()];
+
+          if (!mapData) throw new Error(`Map not found: "${id}"`);
+
+          return fillTemplate(mapTemplate, mapData, `map ${id.trim()}`);
+        });
+
       },
     },
     handleHotUpdate(context) {
