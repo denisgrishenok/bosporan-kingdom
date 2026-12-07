@@ -1,3 +1,5 @@
+// Конвертер originals/images и originals/maps → public/images и public/maps.
+// Запуск из корня проекта: npm run images
 import sharp from 'sharp';
 import fs from 'node:fs';
 import path from 'node:path';
