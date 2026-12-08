@@ -1,11 +1,13 @@
 import path from "path";
 import fs from "fs";
 import { normalizePath } from "vite";
+import MarkdownIt from "markdown-it";
 
 const root = path.resolve(__dirname, "..");
 const watchedDirs = ["src/content", "src/templates", "src/html"].map(
   (dir) => `${normalizePath(path.resolve(root, dir))}/`,
 );
+const md = MarkdownIt();
 
 function fillTemplate(template, data, source) {
   return template.replace(/\{\{(\w+)\}\}/g, (placeholder, key) => {
@@ -54,8 +56,7 @@ export function htmlContent() {
         const map = JSON.parse(fs.readFileSync(mapPath, "utf8"));
         const mapTemplatePath = path.resolve(root, "src/templates/map.html");
         const mapTemplate = fs.readFileSync(mapTemplatePath, "utf8");
-      
-
+        
         const withCards = htmlReplace.replace(/<!-- card:(.+?) -->/g, (match, id) => {
           const card = media[id.trim()];
 
@@ -84,12 +85,22 @@ export function htmlContent() {
 
         });
 
-        return withCards.replace(/<!-- map:(.+?) -->/g, (match, id) => {
+        const withMaps = withCards.replace(/<!-- map:(.+?) -->/g, (match, id) => {
           const mapData = map[id.trim()];
 
           if (!mapData) throw new Error(`Map not found: "${id}"`);
 
           return fillTemplate(mapTemplate, mapData, `map ${id.trim()}`);
+        });
+
+        return withMaps.replace(/<!-- text:(.+?) -->/g, (match, id) => {
+          const textPath = path.resolve(root, "src/content/text", id.trim() + ".md");
+
+          if (!fs.existsSync(textPath)) throw new Error(`Text not found: "${id}"`);
+
+          const textData = fs.readFileSync(textPath, "utf8");
+
+          return md.render(textData);
         });
 
       },
