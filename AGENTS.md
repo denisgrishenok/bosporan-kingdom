@@ -30,10 +30,16 @@
 
 - Пути в include-метках считаются от корня проекта
 
-- Vite отслеживает с помощью плагина в tools/html-plugin.js данные и шаблоны генератора, после их правки не нужен F5 или перезапуск dev-сервера. То же самое касается секций в src/html
+- Генератор контента — плагин в tools/html-plugin.js. Он подставляет метки в HTML: include, card, map, text, gallery. Vite отслеживает src/content, src/templates и src/html: после правок данных, шаблонов или секций не нужен F5 и перезапуск dev-сервера
 
-- Данные карточек лежат в src/content/media.json, а шаблоны — в src/templates/
+- Шаблоны лежат в src/templates/. Данные — в src/content/: media.json (карточки), maps.json (карты), galleries.json (галереи), text/ (проза секций в Markdown, папки по секциям)
 
-- Метка карточки card: с id ставится прямо внутри контейнера секции, без обёртки picture--container-inner: она уже есть в шаблоне
+- Метка card:id — внутри контейнера секции, без обёртки picture--container-inner: она уже в шаблоне card.html
 
-- В данных нет HTML: подпись — это массив строк, текст — массив абзацев, а теги расставляет плагин
+- Метка map:id — внутри map--container; разметку кнопки карты даёт map.html
+
+- Метка text:путь — внутри text-area; путь относительно src/content/text/ без .md (например late/hunnu → src/content/text/late/hunnu.md). В Markdown заголовки ### / ####, абзацы через пустую строку, без HTML. Стили подзаголовков — через .text-area h3 / h4
+
+- Метка gallery:id — на месте всей галереи; контейнер сетки и зоны large-picture--* собирает gallery.html из galleries.json. Кнопки картинок — через photo.html (у карточек btnClass пустой)
+
+- В JSON нет HTML: подпись — массив строк, текст карточки — массив абзацев (абзац — массив строк), теги расставляет плагин. В Markdown тоже без HTML-разметки, кроме обычного синтаксиса ссылок и списков
