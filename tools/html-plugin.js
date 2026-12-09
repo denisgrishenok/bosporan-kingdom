@@ -19,7 +19,8 @@ function fillTemplate(template, data, source) {
 }
 
 function renderPhoto(image, template) {
-  return fillTemplate(template, image, `image ${image.src}`);
+  const imageWithClass = { ...image, btnClass: image.btnClass ? image.btnClass : "" };
+  return fillTemplate(template, imageWithClass, `image ${image.src}`);
 }
 
 function renderParagraph(lines) {
@@ -56,6 +57,10 @@ export function htmlContent() {
         const map = JSON.parse(fs.readFileSync(mapPath, "utf8"));
         const mapTemplatePath = path.resolve(root, "src/templates/map.html");
         const mapTemplate = fs.readFileSync(mapTemplatePath, "utf8");
+        const galleryPath = path.resolve(root, "src/content/galleries.json");
+        const gallery = JSON.parse(fs.readFileSync(galleryPath, "utf8"));
+        const galleryTemplatePath = path.resolve(root, "src/templates/gallery.html");
+        const galleryTemplate = fs.readFileSync(galleryTemplatePath, "utf8");
         
         const withCards = htmlReplace.replace(/<!-- card:(.+?) -->/g, (match, id) => {
           const card = media[id.trim()];
@@ -93,7 +98,7 @@ export function htmlContent() {
           return fillTemplate(mapTemplate, mapData, `map ${id.trim()}`);
         });
 
-        return withMaps.replace(/<!-- text:(.+?) -->/g, (match, id) => {
+        const withText = withMaps.replace(/<!-- text:(.+?) -->/g, (match, id) => {
           const textPath = path.resolve(root, "src/content/text", id.trim() + ".md");
 
           if (!fs.existsSync(textPath)) throw new Error(`Text not found: "${id}"`);
@@ -103,8 +108,28 @@ export function htmlContent() {
           return md.render(textData);
         });
 
+        return withText.replace(/<!-- gallery:(.+?) -->/g, (match, id) => {
+          const galleryData = gallery[id.trim()];
+
+          if (!galleryData) throw new Error(`Gallery not found: "${id}"`);
+
+          const imagesHTML = galleryData.images.map((image) => renderPhoto(image, photoTemplate));
+          const firstImageHTML = imagesHTML[0];
+          const restImagesHTML = imagesHTML.slice(1).join("");
+          const captionHTML = renderParagraph(galleryData.caption);
+          
+          const galleryParts = {
+            containerClass: galleryData.containerClass,
+            firstImage: firstImageHTML,
+            caption: captionHTML,
+            restImages: restImagesHTML
+          }
+
+          return fillTemplate(galleryTemplate, galleryParts, `gallery ${id.trim()}`);
+        });
       },
     },
+
     handleHotUpdate(context) {
       const isWatched = watchedDirs.some((dir) => context.file.startsWith(dir));
       if (!isWatched) return;

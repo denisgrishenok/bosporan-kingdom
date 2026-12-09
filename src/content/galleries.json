@@ -1,0 +1,140 @@
+{
+    "Kul-Oba": {
+        "containerClass": "spartok__large-picture-container",
+        "caption": [
+            "КУРГАН КУЛЬ-ОБА",
+            "Золотые украшения: диск с подвесками, наконечник шейной гривны, пластина в виде фигуры оленя, сосуд с изображениями скифов",
+            "Государственный Эрмитаж"
+        ],
+        "images": [
+            {
+                "btnClass": "large-picture--1",
+                "alt": "Золотой диск с подвесками. Курган Куль-Оба",
+                "avif": "/images/Kul-Oba_disk.avif",
+                "imgClass": "picture--img",
+                "src": "/images/Kul-Oba_disk.png",
+                "width": "348",
+                "height": "748"
+            },
+            {
+                "btnClass": "large-picture--2",
+                "alt": "Наконечник шейной гривны. Курган Куль-Оба",
+                "avif": "/images/Kul-Oba_grivna.avif",
+                "imgClass": "picture--img",
+                "src": "/images/Kul-Oba_grivna.png",
+                "width": "1036",
+                "height": "464"
+            },
+            {
+                "btnClass": "large-picture--3",
+                "alt": "Золотая пластина в виде фигуры оленя. Курган Куль-Оба",
+                "avif": "/images/Kul-Oba_deer.avif",
+                "imgClass": "picture--img",
+                "src": "/images/Kul-Oba_deer.png",
+                "width": "1004",
+                "height": "596"
+            },
+            {
+                "btnClass": "large-picture--4",
+                "alt": "Золотой сосуд. Курган Куль-Оба",
+                "avif": "/images/Kul-Oba.avif",
+                "imgClass": "picture--img",
+                "src": "/images/Kul-Oba.png",
+                "width": "701",
+                "height": "876"
+            }
+        ]
+    },
+    "Bliznitsa": {
+        "containerClass": "spartok__large-picture-container-2",
+        "caption": [
+            "КУРГАН БОЛЬШАЯ БЛИЗНИЦА",
+            "Раскопки 1864 г. (рисунок), роспись склепа №2 (склеп Деметры), золотые украшения: пектораль и височные подвески",
+            "Государственный Эрмитаж"
+        ],
+        "images": [
+            {
+                "btnClass": "large-picture--1",
+                "alt": "Раскопки Курган Большая Близница",
+                "avif": "/images/Bolshaya-Bliznitsa.avif",
+                "imgClass": "wide-picture--img",
+                "src": "/images/Bolshaya-Bliznitsa.png",
+                "width": "989",
+                "height": "552"
+            },
+            {
+                "btnClass": "large-picture--2",
+                "alt": "Роспись склепа Деметры. Курган Большая Близница",
+                "avif": "/images/Bolshaya-Bliznitsa_Demetra.avif",
+                "imgClass": "picture--img",
+                "src": "/images/Bolshaya-Bliznitsa_Demetra.png",
+                "width": "833",
+                "height": "650"
+            },
+            {
+                "btnClass": "large-picture--3",
+                "alt": "Золотая пектораль. Курган Большая Близница",
+                "avif": "/images/Bolshaya-Bliznitsa_pectoral.avif",
+                "imgClass": "picture--img",
+                "src": "/images/Bolshaya-Bliznitsa_pectoral.png",
+                "width": "728",
+                "height": "640"
+            },
+            {
+                "btnClass": "large-picture--4",
+                "alt": "Золотые подвески. Курган Большая Близница",
+                "avif": "/images/Bolshaya-Bliznitsa_earrings.avif",
+                "imgClass": "picture--img",
+                "src": "/images/Bolshaya-Bliznitsa_earrings.png",
+                "width": "694",
+                "height": "608"
+            }
+        ]
+    },
+    "Vasy": {
+        "containerClass": "spartok__large-picture-container-2",
+        "caption": [
+            "КУРГАН ВАСЮРИНСКАЯ ГОРА",
+            "Элемент деревянного саркофага, раскопки кургана 1868-1872 гг. (Рисунок), роспись стены гробницы, бронзовое украшение колесницы",
+            "Государственный Эрмитаж"
+        ],
+        "images": [
+            {
+                "btnClass": "large-picture--1",
+                "alt": "Элемент деревянного саркофага курган Васюринская Гора",
+                "avif": "/images/Vasy_sarcophagus.avif",
+                "imgClass": "wide-picture--img",
+                "src": "/images/Vasy_sarcophagus.png",
+                "width": "1240",
+                "height": "292"
+            },
+            {
+                "btnClass": "large-picture--2",
+                "alt": "Раскопки 1868-1872 гг. курган Васюринская Гора",
+                "avif": "/images/Vasy.avif",
+                "imgClass": "picture--img",
+                "src": "/images/Vasy.png",
+                "width": "852",
+                "height": "784"
+            },
+            {
+                "btnClass": "large-picture--3",
+                "alt": "Роспись стены гробницы курган Васюринская Гора",
+                "avif": "/images/Vasy_crypt.avif",
+                "imgClass": "picture--img",
+                "src": "/images/Vasy_crypt.png",
+                "width": "732",
+                "height": "674"
+            },
+            {
+                "btnClass": "large-picture--4",
+                "alt": "Бронзовое украшение колесницы курган Васюринская Гора",
+                "avif": "/images/Vasy_acrotery.avif",
+                "imgClass": "picture--img",
+                "src": "/images/Vasy_acrotery.png",
+                "width": "726",
+                "height": "654"
+            }
+        ]
+    }
+}
